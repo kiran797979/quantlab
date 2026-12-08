@@ -1,6 +1,6 @@
 # QuantLab resume draft
 
-**Stack:** Python, NumPy, scikit-learn, Matplotlib, GitHub Actions. **Target role:** FinTech/Quant Engineer. **GitHub URL:** pending public repository creation.
+**Stack:** Python, NumPy, scikit-learn, Matplotlib, GitHub Actions. **Target role:** FinTech/Quant Engineer. **GitHub URL:** https://github.com/kiran797979/quantlab.
 
 ```latex
 \item Built a synthetic, time-ordered next-return experiment with lag-only features, validation-selected trading threshold and a held-out cost-aware long/cash backtest.
